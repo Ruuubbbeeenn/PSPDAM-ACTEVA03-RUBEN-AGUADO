@@ -1,0 +1,14 @@
+Inicio del registro de pedidos
+[Cocinero-1] tomó Pedido(id=1, nombre='Paella')
+[Cocinero-2] tomó Pedido(id=2, nombre='Tortilla')
+[Cocinero-3] tomó Pedido(id=3, nombre='Gazpacho')
+[Cocinero-3] completó Pedido(id=3, nombre='Gazpacho')
+[Cocinero-3] tomó Pedido(id=4, nombre='Croquetas')
+[Cocinero-1] completó Pedido(id=1, nombre='Paella')
+[Cocinero-1] tomó Pedido(id=5, nombre='Pulpo')
+[Cocinero-2] completó Pedido(id=2, nombre='Tortilla')
+[Cocinero-2] tomó Pedido(id=6, nombre='Fabada')
+[Cocinero-3] completó Pedido(id=4, nombre='Croquetas')
+[Cocinero-2] completó Pedido(id=6, nombre='Fabada')
+[Cocinero-1] completó Pedido(id=5, nombre='Pulpo')
+Todos los pedidos han sido procesados.
